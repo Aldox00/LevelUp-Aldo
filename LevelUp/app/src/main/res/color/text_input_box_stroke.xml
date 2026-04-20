@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Color del borde cuando el campo está enfocado (negro) -->
+    <item android:color="@color/black" android:state_focused="true"/>
+    <!-- Color del borde en estado normal (gris) -->
+    <item android:color="@color/neutral_grey"/>
+</selector>

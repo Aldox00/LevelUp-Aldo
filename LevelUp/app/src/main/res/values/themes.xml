@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.LevelUp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/action_cyber</item>
+        <item name="android:windowBackground">@color/bg_cyber</item>
+        <item name="colorSurface">@color/bg_cyber</item>
+        <item name="colorOnSurface">@color/white</item>
+    </style>
+
+    <style name="Theme.LevelUp" parent="Base.Theme.LevelUp" />
+
+    <!-- Estilo para los diálogos Cyberpunk -->
+    <style name="CyberDialog" parent="Theme.Material3.DayNight.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="colorSurface">@color/bg_cyber</item>
+        <item name="android:textColorPrimary">@color/white</item>
+    </style>
+</resources>

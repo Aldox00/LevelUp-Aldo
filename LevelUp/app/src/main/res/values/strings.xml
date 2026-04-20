@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">LevelUp!</string>
+
+    <string-array name="gender_options">
+        <item>Género</item>
+        <item>Hombre</item>
+        <item>Mujer</item>
+        <item>Otro</item>
+    </string-array>
+
+    <string name="level_label">Nivel %1$d</string>
+    <string name="default_username">Lau</string>
+    <string name="default_password">123</string>
+    <string name="default_name">Laurita</string>
+    <string name="gender_female">Femenino</string>
+    <string name="default_email">lau@example.com</string>
+    <string name="default_phone">123456789</string>
+</resources>
